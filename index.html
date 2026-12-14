@@ -655,6 +655,365 @@
           margin-top: 2rem;
         }
       }
+
+      /* Despertar page styles */
+      .despertar-container {
+        min-height: 100vh;
+        background: #FFFFFF;
+        font-family: 'Montserrat', sans-serif;
+        color: #2D1B4E;
+        overflow-x: hidden;
+      }
+
+      .despertar-hero {
+        text-align: center;
+        padding: 3rem 1rem 2rem;
+        position: relative;
+      }
+
+      .despertar-logo {
+        width: 320px;
+        max-width: 80%;
+        height: auto;
+        margin-bottom: 1.5rem;
+      }
+
+      .despertar-hero p {
+        font-size: 1.15rem;
+        font-weight: 300;
+        color: #6B3FA0;
+        max-width: 600px;
+        margin: 0 auto;
+        line-height: 1.6;
+      }
+
+      .despertar-section {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 2rem 1.5rem;
+      }
+
+      .despertar-section h2 {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: #5B21B6;
+        margin-bottom: 1.2rem;
+        text-align: center;
+      }
+
+      .despertar-card {
+        background: #F5F0FF;
+        border: 1px solid #D8B4FE;
+        border-radius: 1rem;
+        padding: 2rem;
+        margin-bottom: 2rem;
+      }
+
+      .despertar-card p {
+        font-size: 1.05rem;
+        line-height: 1.7;
+        margin-bottom: 1rem;
+        color: #3B1F6E;
+      }
+
+      .despertar-card p:last-child {
+        margin-bottom: 0;
+      }
+
+      .despertar-quote {
+        border-left: 3px solid #7C3AED;
+        padding-left: 1.2rem;
+        margin: 1.5rem 0;
+        font-style: italic;
+        color: #6B3FA0;
+      }
+
+      .despertar-list {
+        list-style: none;
+        padding: 0;
+      }
+
+      .despertar-list li {
+        padding: 0.6rem 0;
+        padding-left: 1.5rem;
+        position: relative;
+        font-size: 1.05rem;
+        line-height: 1.5;
+        color: #3B1F6E;
+      }
+
+      .despertar-list li::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 8px;
+        height: 8px;
+        background: #7C3AED;
+        border-radius: 50%;
+        box-shadow: 0 0 8px rgba(124, 58, 237, 0.4);
+      }
+
+      .despertar-para-quem {
+        display: grid;
+        gap: 0.3rem;
+      }
+
+      .despertar-modulos {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .despertar-modulo-item {
+        background: #F5F0FF;
+        border: 1px solid #D8B4FE;
+        border-radius: 0.75rem;
+        padding: 1.2rem 1.5rem;
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+      }
+
+      .despertar-modulo-num {
+        background: linear-gradient(135deg, #7C3AED, #A855F7);
+        color: white;
+        font-weight: 700;
+        font-size: 0.85rem;
+        padding: 0.35rem 0.7rem;
+        border-radius: 0.4rem;
+        white-space: nowrap;
+        min-width: fit-content;
+      }
+
+      .despertar-modulo-info h3 {
+        font-size: 1.05rem;
+        font-weight: 700;
+        margin-bottom: 0.3rem;
+        color: #3B1F6E;
+      }
+
+      .despertar-modulo-info p {
+        font-size: 0.9rem;
+        color: #6B3FA0;
+        margin: 0;
+      }
+
+      .despertar-modulo-badge {
+        font-size: 0.7rem;
+        background: #EDE9FE;
+        color: #7C3AED;
+        padding: 0.15rem 0.5rem;
+        border-radius: 0.3rem;
+        margin-left: 0.5rem;
+        font-weight: 700;
+      }
+
+      .despertar-screenshots {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        margin: 2rem 0;
+        flex-wrap: wrap;
+      }
+
+      .despertar-screenshots img {
+        width: 220px;
+        height: auto;
+        border-radius: 0.75rem;
+        border: 2px solid #D8B4FE;
+        box-shadow: 0 8px 30px rgba(124, 58, 237, 0.15);
+        transition: transform 0.3s ease;
+      }
+
+      .despertar-screenshots img:hover {
+        transform: scale(1.03);
+      }
+
+      .despertar-promo-img {
+        width: 100%;
+        max-width: 500px;
+        border-radius: 1rem;
+        margin: 1.5rem auto;
+        display: block;
+        border: 2px solid #D8B4FE;
+        box-shadow: 0 8px 30px rgba(124, 58, 237, 0.15);
+      }
+
+      .despertar-pricing {
+        text-align: center;
+        padding: 2.5rem 1.5rem;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .despertar-pricing-box {
+        background: #F5F0FF;
+        border: 2px solid #7C3AED;
+        border-radius: 1.5rem;
+        padding: 2.5rem 2rem;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .despertar-pricing-box::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: linear-gradient(90deg, #7C3AED, #A855F7, #C084FC, #A855F7, #7C3AED);
+      }
+
+      .despertar-old-price {
+        font-size: 1.3rem;
+        text-decoration: line-through;
+        color: #9CA3AF;
+        margin-bottom: 0.5rem;
+      }
+
+      .despertar-new-price {
+        font-size: 3rem;
+        font-weight: 700;
+        color: #5B21B6;
+        line-height: 1.1;
+        margin-bottom: 0.3rem;
+      }
+
+      .despertar-new-price small {
+        font-size: 1rem;
+        font-weight: 400;
+        color: #6B3FA0;
+      }
+
+      .despertar-installment {
+        font-size: 1.1rem;
+        color: #6B3FA0;
+        margin-bottom: 0.3rem;
+      }
+
+      .despertar-access-info {
+        font-size: 0.95rem;
+        color: #7C3AED;
+        font-weight: 600;
+        margin: 1rem 0 1.5rem;
+      }
+
+      .despertar-cta-btn {
+        display: inline-block;
+        background: linear-gradient(135deg, #7C3AED, #9333EA, #A855F7);
+        color: white;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 1.3rem;
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-decoration: none;
+        padding: 1.2rem 3rem;
+        border-radius: 0.75rem;
+        border: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 25px rgba(124, 58, 237, 0.35);
+        width: 100%;
+        max-width: 400px;
+        text-transform: uppercase;
+      }
+
+      .despertar-cta-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 35px rgba(124, 58, 237, 0.5);
+        background: linear-gradient(135deg, #8B5CF6, #A855F7, #C084FC);
+      }
+
+      .despertar-guarantee {
+        margin-top: 1.5rem;
+        font-size: 0.9rem;
+        color: #6B3FA0;
+      }
+
+      .despertar-faq {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 2rem 1.5rem;
+      }
+
+      .despertar-faq-item {
+        background: #F5F0FF;
+        border: 1px solid #D8B4FE;
+        border-radius: 0.75rem;
+        padding: 1.2rem 1.5rem;
+        margin-bottom: 1rem;
+      }
+
+      .despertar-faq-item strong {
+        color: #5B21B6;
+        display: block;
+        margin-bottom: 0.4rem;
+        font-size: 1rem;
+      }
+
+      .despertar-faq-item p {
+        font-size: 0.95rem;
+        color: #6B3FA0;
+        margin: 0;
+        line-height: 1.5;
+      }
+
+      .despertar-footer {
+        text-align: center;
+        padding: 2rem 1rem;
+        font-size: 0.85rem;
+      }
+
+      .despertar-footer a {
+        color: #7C3AED;
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+
+      .despertar-footer a:hover {
+        color: #5B21B6;
+      }
+
+      .despertar-divider {
+        width: 60px;
+        height: 2px;
+        background: linear-gradient(90deg, transparent, #7C3AED, transparent);
+        margin: 2rem auto;
+      }
+
+      @media screen and (max-width: 700px) {
+        .despertar-hero p {
+          font-size: 1rem;
+        }
+
+        .despertar-section h2 {
+          font-size: 1.4rem;
+        }
+
+        .despertar-card {
+          padding: 1.3rem;
+        }
+
+        .despertar-new-price {
+          font-size: 2.4rem;
+        }
+
+        .despertar-cta-btn {
+          font-size: 1.1rem;
+          padding: 1rem 2rem;
+        }
+
+        .despertar-screenshots img {
+          width: 160px;
+        }
+
+        .despertar-logo {
+          width: 240px;
+        }
+      }
     </style>
   </head>
   <body>
@@ -683,7 +1042,7 @@
     </header>
 
     <div class="curso-banner-container">
-      <a href="/curso" class="curso-banner-btn" id="curso-banner-btn">MEU CURSO DE INSTAGRAM</a>
+      <a href="/despertar" class="curso-banner-btn" id="curso-banner-btn">TE ENSINO COMO DESPERTAR</a>
     </div>
 
     <main class="general-container">
@@ -802,6 +1161,156 @@
         </div>
       </div>
     </div>
+    <!-- DESPERTAR PAGE -->
+    <div id="page-despertar" style="display: none;">
+      <div class="despertar-container">
+
+        <!-- Hero -->
+        <div class="despertar-hero">
+          <img src="/irmandade-logo.png" alt="Irmandade Ascend&ecirc;ncia" class="despertar-logo">
+          <p>Como despertar e elevar seu n&iacute;vel de consci&ecirc;ncia mesmo vivendo nesse inferno.</p>
+        </div>
+
+        <div class="despertar-divider"></div>
+
+        <!-- Para quem e -->
+        <div class="despertar-section">
+          <h2>Isso &eacute; pra voc&ecirc; que...</h2>
+          <div class="despertar-card">
+            <ul class="despertar-list despertar-para-quem">
+              <li>N&atilde;o quer ficar vendo a vida passar diante dos seus olhos</li>
+              <li>Todos os seus dias parecem iguais</li>
+              <li>Nunca consegue evoluir de verdade</li>
+              <li>Testou t&eacute;cnicas de evolu&ccedil;&atilde;o por um tempo mas parou</li>
+              <li>Quer come&ccedil;ar a criar algo seu, mas n&atilde;o sabe por onde come&ccedil;ar</li>
+              <li>Quer prosperar e ter uma mudan&ccedil;a verdadeira</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Nao e sua culpa -->
+        <div class="despertar-section">
+          <h2>N&atilde;o &eacute; sua culpa</h2>
+          <div class="despertar-card">
+            <p>Voc&ecirc; tentou t&eacute;cnicas, v&iacute;deos, cursos e promessas de Ano Novo. Ningu&eacute;m te mostrou o &uacute;nico lugar onde a mudan&ccedil;a acontece: <strong style="color: #5B21B6;">DENTRO DE VOC&Ecirc;.</strong></p>
+            <div class="despertar-quote">
+              &ldquo;At&eacute; voc&ecirc; tornar o inconsciente consciente, ele ir&aacute; dirigir sua vida e voc&ecirc; vai cham&aacute;-lo de destino&rdquo; &mdash; Carl Jung
+            </div>
+            <p>O mundo de dentro reflete o mundo de fora. Enquanto tu n&atilde;o mudar o mundo de dentro, o mundo de fora n&atilde;o vai mudar.</p>
+          </div>
+        </div>
+
+        <!-- O que voce vai aprender -->
+        <div class="despertar-section">
+          <h2>O que voc&ecirc; vai aprender</h2>
+          <div class="despertar-card">
+            <ul class="despertar-list">
+              <li>Como sair do piloto autom&aacute;tico e viver com consci&ecirc;ncia</li>
+              <li>A medita&ccedil;&atilde;o verdadeira (n&atilde;o a vers&atilde;o comercial)</li>
+              <li>Como se libertar de v&iacute;cios e criar virtudes</li>
+              <li>O poder do desapego silencioso</li>
+              <li>Viver um dia de cada vez com prop&oacute;sito</li>
+              <li>Seguir a voz de Deus e agir como co-criador</li>
+              <li>Elevar sua frequ&ecirc;ncia com a&ccedil;&otilde;es simples e poderosas</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Preview da plataforma -->
+        <div class="despertar-section">
+          <h2>Dentro da plataforma</h2>
+          <div class="despertar-screenshots">
+            <img src="/irmandade-promo.jpeg" alt="Irmandade Ascend&ecirc;ncia - Plataforma">
+          </div>
+        </div>
+
+        <div class="despertar-divider"></div>
+
+        <!-- Modulos -->
+        <div class="despertar-section">
+          <h2>O que est&aacute; incluso</h2>
+          <div class="despertar-modulos">
+            <div class="despertar-modulo-item">
+              <span class="despertar-modulo-num">01</span>
+              <div class="despertar-modulo-info">
+                <h3>Inicia&ccedil;&atilde;o</h3>
+                <p>14 aulas gravadas para elevar a frequ&ecirc;ncia com conte&uacute;dos e exerc&iacute;cios simples e poderosos</p>
+              </div>
+            </div>
+            <div class="despertar-modulo-item">
+              <span class="despertar-modulo-num">02</span>
+              <div class="despertar-modulo-info">
+                <h3>Desafio Espiritual <span class="despertar-modulo-badge">EM BREVE</span></h3>
+                <p>Exerc&iacute;cios diretos pra sair do autom&aacute;tico</p>
+              </div>
+            </div>
+            <div class="despertar-modulo-item">
+              <span class="despertar-modulo-num">03</span>
+              <div class="despertar-modulo-info">
+                <h3>Ingl&ecirc;s <span class="despertar-modulo-badge">EM BREVE</span></h3>
+                <p>O que eu fiz depois de largar o ensino m&eacute;dio pra aprender ingl&ecirc;s</p>
+              </div>
+            </div>
+            <div class="despertar-modulo-item">
+              <span class="despertar-modulo-num">04</span>
+              <div class="despertar-modulo-info">
+                <h3>Cria&ccedil;&atilde;o de Conte&uacute;do <span class="despertar-modulo-badge">EM BREVE</span></h3>
+                <p>Como eu consegui mais de 25 mil seguidores em 6 meses</p>
+              </div>
+            </div>
+            <div class="despertar-modulo-item">
+              <span class="despertar-modulo-num" style="background: linear-gradient(135deg, #B8860B, #FFD700);">BONUS</span>
+              <div class="despertar-modulo-info">
+                <h3>Aulas ao vivo todo m&ecirc;s</h3>
+                <p>Aulas infinitas + comunidade fechada no WhatsApp</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="despertar-divider"></div>
+
+        <!-- Preco -->
+        <div class="despertar-pricing">
+          <div class="despertar-pricing-box">
+            <p class="despertar-old-price">De R$ 592</p>
+            <p class="despertar-new-price">R$ 217,05 <small>a vista</small></p>
+            <p class="despertar-installment">ou 12x de R$ 22,06</p>
+            <p class="despertar-access-info">Acesso VITAL&Iacute;CIO &mdash; pague uma vez, acesse para sempre</p>
+            <a href="https://pay.hub.la/RkRVlaW8YuZ3fwR4q2hX" target="_blank" class="despertar-cta-btn">QUERO DESPERTAR</a>
+            <p class="despertar-guarantee">7 dias de garantia. Se n&atilde;o gostar, devolvemos 100% do valor.</p>
+          </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="despertar-faq">
+          <h2 style="font-size: 1.5rem; font-weight: 700; color: #5B21B6; text-align: center; margin-bottom: 1.2rem;">D&uacute;vidas comuns</h2>
+          <div class="despertar-faq-item">
+            <strong>&ldquo;N&atilde;o tenho tempo&rdquo;</strong>
+            <p>Aulas gravadas e 1 live por m&ecirc;s, no seu ritmo.</p>
+          </div>
+          <div class="despertar-faq-item">
+            <strong>&ldquo;J&aacute; tentei de tudo&rdquo;</strong>
+            <p>Aqui voc&ecirc; muda a frequ&ecirc;ncia, n&atilde;o s&oacute; a t&eacute;cnica.</p>
+          </div>
+          <div class="despertar-faq-item">
+            <strong>&ldquo;Ser&aacute; que &eacute; pra mim?&rdquo;</strong>
+            <p>Se voc&ecirc; chegou at&eacute; aqui, &eacute;.</p>
+          </div>
+        </div>
+
+        <!-- CTA Final -->
+        <div style="text-align: center; padding: 1rem 1rem 2rem;">
+          <a href="https://pay.hub.la/RkRVlaW8YuZ3fwR4q2hX" target="_blank" class="despertar-cta-btn">ENTRAR NA IRMANDADE</a>
+        </div>
+
+        <!-- Footer -->
+        <div class="despertar-footer">
+          <a href="/">&#8592; Voltar para o in&iacute;cio</a>
+        </div>
+      </div>
+    </div>
+
     <script>
       // Simple client-side router
       function navigateTo(path) {
@@ -813,17 +1322,25 @@
         var path = window.location.pathname;
         var pageHome = document.getElementById('page-home');
         var pageCurso = document.getElementById('page-curso');
+        var pageDespertar = document.getElementById('page-despertar');
 
         window.scrollTo(0, 0);
 
+        // Hide all pages first
+        pageHome.style.display = 'none';
+        pageCurso.style.display = 'none';
+        pageDespertar.style.display = 'none';
+
         if (path === '/curso') {
-          pageHome.style.display = 'none';
           pageCurso.style.display = 'block';
           document.body.style.background = 'none';
           document.title = 'Patrick PReis - Curso';
+        } else if (path === '/despertar') {
+          pageDespertar.style.display = 'block';
+          document.body.style.background = '#FFFFFF';
+          document.title = 'Irmandade Ascend\u00EAncia - Despertar';
         } else {
           pageHome.style.display = 'block';
-          pageCurso.style.display = 'none';
           document.body.style.background = 'var(--background-color)';
           document.title = 'Patrick PReis - Singer-Songwriter';
         }
@@ -855,7 +1372,7 @@
           donationText: "I'm an independent artist. Support my journey with Bitcoin:",
           contactTitle: 'CONNECT WITH ME',
           contactText: 'I am an independent artist open to collaborations with other followers of God.',
-          cursoBanner: 'MY INSTAGRAM COURSE'
+          cursoBanner: 'I TEACH YOU HOW TO AWAKEN'
         },
         pt: {
           aboutTitle: 'SOBRE MIM',
@@ -869,7 +1386,7 @@
           donationText: 'Sou um artista independente. Apoie minha jornada com Bitcoin:',
           contactTitle: 'CONECTE-SE COMIGO',
           contactText: 'Sou um artista independente aberto a colaborações com outros seguidores de Deus.',
-          cursoBanner: 'MEU CURSO DE INSTAGRAM'
+          cursoBanner: 'TE ENSINO COMO DESPERTAR'
         }
       };
 

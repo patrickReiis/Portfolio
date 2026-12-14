@@ -1,5 +1,6 @@
 # Portfolio
 
+how to run:
 ```
-$ npm run dev
+npx serve .
 ```
